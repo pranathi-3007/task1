@@ -9,7 +9,7 @@ This repository contains simple programming programs in Python, Java and JavaScr
 - JavaScript
 
 ## 🐍 Python Programs
-1. [add](Python/add.py)
+1. [add](python/add.py)
 2. [Palindrome](Python/palindrome.py)
 3. [Factorial](Python/factorial.py)
 
