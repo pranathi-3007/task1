@@ -1,26 +1,25 @@
-# task1
+# 💻 Programming Snippet Library
 
-## **Education**
-btech 5th sem 
+## 📌 About
+This repository contains simple programming programs in Python, Java and JavaScript. It helps beginners practise basic programming concepts.
 
-*languages*
-- c
-- java
-- python
+## 🚀 Programming Languages
+- Python
+- Java
+- JavaScript
 
-## **certificates**
-- python cisco
-- nptl
-- task
+## 🐍 Python Programs
+1. [Hello World](Python/add.py)
+2. [Palindrome](Python/palindrome.py)
+3. [Factorial](Python/factorial.py)
 
-## **projects**
-1. addentance system
-2. nodejs
+## ☕ Java Programs
+1. [Hello World](Java/Hello.java)
+2. [Palindrome](Java/Palindrome.java)
+3. [Factorial](Java/Factorial.java)
 
-| skills | language |
-| -------- | -------|
-| java | puthon |
+## 🌐 JavaScript Programs
+1. [Hello World](JavaScript/hello.js)
+2. [Palindrome](JavaScript/palindrome.js)
+3. [Factorial](JavaScript/factorial.js)
 
-![My Photo](profile.jpg)
-
-[My GitHub](https://github.com/)
